@@ -123,6 +123,22 @@
   "source": "ORCID"
  },
  {
+  "title": "Analysis of Retractions in Construction and BIM Research: Two Patterns of Retraction",
+  "year": 2026,
+  "month": 12,
+  "added": 1796334731467,
+  "type": "journal",
+  "orcid_type": "journal-article",
+  "venue": "Publications",
+  "doi": "10.3390/publications14040086",
+  "url": "https://doi.org/10.3390/publications14040086",
+  "authors": [
+   "Andrzej Szymon Borkowski"
+  ],
+  "bibtex": null,
+  "source": "ORCID"
+ },
+ {
   "title": "Applying Generative Design and Visual Programming in the Context of Digital Twins for Future Smart Cities - script",
   "year": 2026,
   "month": 3,
@@ -185,24 +201,6 @@
   "url": "",
   "authors": [
    "Andrzej Szymon Borkowski"
-  ],
-  "bibtex": null,
-  "source": "ORCID"
- },
- {
-  "title": "Evolution of Convolutional and Recurrent Artificial Neural Networks in the Context of BIM: Deep Insight and New Tool, Bimetria",
-  "year": 2025,
-  "month": 11,
-  "added": 1764148814658,
-  "type": "preprint",
-  "orcid_type": "preprint",
-  "venue": "",
-  "doi": "10.20944/preprints202511.1749.v1",
-  "url": "https://doi.org/10.20944/preprints202511.1749.v1",
-  "authors": [
-   "Andrzej Szymon Borkowski",
-   "Łukasz Kochański",
-   "Konrad Rukat"
   ],
   "bibtex": null,
   "source": "ORCID"
@@ -1010,23 +1008,6 @@
   "source": "ORCID"
  },
  {
-  "title": "Landscape Information Model (LIM): a case study of Ołtarzew Park in Ożarów Mazowiecki municipality",
-  "year": 2023,
-  "month": 6,
-  "added": 1689063599605,
-  "type": "journal",
-  "orcid_type": "journal-article",
-  "venue": "Budownictwo i Architektura",
-  "doi": "10.35784/bud-arch.3547",
-  "url": "https://doi.org/10.35784/bud-arch.3547",
-  "authors": [
-   "Andrzej Borkowski",
-   "Natalia Łuczkiewicz"
-  ],
-  "bibtex": null,
-  "source": "ORCID"
- },
- {
   "title": "Low-Cost Internet of Things Solution for Building Information Modeling Level 3B—Monitoring, Analysis and Management",
   "year": 2024,
   "month": 2,
@@ -1697,6 +1678,24 @@
   "source": "ORCID"
  },
  {
+  "title": "Evolution of Convolutional and Recurrent Artificial Neural Networks in the Context of BIM: Deep Insight and New Tool, Bimetria",
+  "year": 2025,
+  "month": 11,
+  "added": 1764148814658,
+  "type": "preprint",
+  "orcid_type": "preprint",
+  "venue": "",
+  "doi": "10.20944/preprints202511.1749.v1",
+  "url": "https://doi.org/10.20944/preprints202511.1749.v1",
+  "authors": [
+   "Andrzej Szymon Borkowski",
+   "Łukasz Kochański",
+   "Konrad Rukat"
+  ],
+  "bibtex": null,
+  "source": "ORCID"
+ },
+ {
   "title": "Zastosowanie technologii BIM w istniejących obiektach na przykładzie budynku biurowego",
   "year": 2022,
   "month": 6,
@@ -2302,18 +2301,18 @@
   "source": "ORCID"
  },
  {
-  "title": "Modelowanie terenu i skarp na podstawie wektorowej mapy zasadniczej fragmentu miasta Bydgoszczy w oprogramowaniu GIS",
-  "year": 2015,
-  "month": 0,
-  "added": 1625503577083,
-  "type": "conference",
-  "orcid_type": "conference-poster",
-  "venue": "",
-  "doi": "",
-  "url": "",
+  "title": "Landscape Information Model (LIM): a case study of Ołtarzew Park in Ożarów Mazowiecki municipality",
+  "year": 2023,
+  "month": 6,
+  "added": 1689063599605,
+  "type": "journal",
+  "orcid_type": "journal-article",
+  "venue": "Budownictwo i Architektura",
+  "doi": "10.35784/bud-arch.3547",
+  "url": "https://doi.org/10.35784/bud-arch.3547",
   "authors": [
-   "Andrzej Szymon Borkowski",
-   "D. Grylak"
+   "Andrzej Borkowski",
+   "Natalia Łuczkiewicz"
   ],
   "bibtex": null,
   "source": "ORCID"
@@ -2718,6 +2717,23 @@
   "authors": [
    "Andrzej Szymon Borkowski",
    "M. Walczuk"
+  ],
+  "bibtex": null,
+  "source": "ORCID"
+ },
+ {
+  "title": "Modelowanie terenu i skarp na podstawie wektorowej mapy zasadniczej fragmentu miasta Bydgoszczy w oprogramowaniu GIS",
+  "year": 2015,
+  "month": 0,
+  "added": 1625503577083,
+  "type": "conference",
+  "orcid_type": "conference-poster",
+  "venue": "",
+  "doi": "",
+  "url": "",
+  "authors": [
+   "Andrzej Szymon Borkowski",
+   "D. Grylak"
   ],
   "bibtex": null,
   "source": "ORCID"
