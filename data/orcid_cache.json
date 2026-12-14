@@ -206,22 +206,6 @@
   "source": "ORCID"
  },
  {
-  "title": "The BIM Neural Pathways (BNP) concept: BIM competence pathways reinforced by micro-loops in real project events",
-  "year": 2025,
-  "month": 12,
-  "added": 1764761877629,
-  "type": "preprint",
-  "orcid_type": "preprint",
-  "venue": "Zenodo",
-  "doi": "10.5281/zenodo.17801645",
-  "url": "",
-  "authors": [
-   "Andrzej Szymon Borkowski"
-  ],
-  "bibtex": null,
-  "source": "ORCID"
- },
- {
   "title": "The ‘Heavy Families’ plug-in for Autodesk Revit, used to detect heavy BIM library objects",
   "year": 2025,
   "month": 12,
@@ -746,7 +730,7 @@
   "type": "preprint",
   "orcid_type": "preprint",
   "venue": "Zenodo",
-  "doi": "10.5281/zenodo.22924335",
+  "doi": "10.5281/zenodo.22924334",
   "url": "",
   "authors": [
    "Andrzej Borkowski",
@@ -833,6 +817,22 @@
   "venue": "Geoinformatica Polonica",
   "doi": "10.4467/21995923gp.26.002.24383",
   "url": "https://doi.org/10.4467/21995923GP.26.002.24383",
+  "authors": [
+   "Andrzej Szymon Borkowski"
+  ],
+  "bibtex": null,
+  "source": "ORCID"
+ },
+ {
+  "title": "Subsumpcja i meronomia jako mechanizmy organizacjiinformacji w BIM",
+  "year": 2026,
+  "month": 12,
+  "added": 1797259274312,
+  "type": "journal",
+  "orcid_type": "journal-article",
+  "venue": "Przegląd Budowlany",
+  "doi": "10.5604/01.3001.0056.1870",
+  "url": "https://doi.org/10.5604/01.3001.0056.1870",
   "authors": [
    "Andrzej Szymon Borkowski"
   ],
@@ -1017,22 +1017,6 @@
   "venue": "Journal of Sensor and Actuator Networks",
   "doi": "10.3390/jsan13020019",
   "url": "https://doi.org/10.3390/jsan13020019",
-  "authors": [
-   "Andrzej Szymon Borkowski"
-  ],
-  "bibtex": null,
-  "source": "ORCID"
- },
- {
-  "title": "A Literature Review of BIM Definitions: Narrow and Broad Views",
-  "year": 2023,
-  "month": 11,
-  "added": 1699930517395,
-  "type": "preprint",
-  "orcid_type": "preprint",
-  "venue": "",
-  "doi": "10.20944/preprints202311.0764.v1",
-  "url": "https://doi.org/10.20944/preprints202311.0764.v1",
   "authors": [
    "Andrzej Szymon Borkowski"
   ],
@@ -1696,6 +1680,22 @@
   "source": "ORCID"
  },
  {
+  "title": "The BIM Neural Pathways (BNP) concept: BIM competence pathways reinforced by micro-loops in real project events",
+  "year": 2025,
+  "month": 12,
+  "added": 1764761877629,
+  "type": "preprint",
+  "orcid_type": "preprint",
+  "venue": "Zenodo",
+  "doi": "10.5281/zenodo.17801645",
+  "url": "",
+  "authors": [
+   "Andrzej Szymon Borkowski"
+  ],
+  "bibtex": null,
+  "source": "ORCID"
+ },
+ {
   "title": "Zastosowanie technologii BIM w istniejących obiektach na przykładzie budynku biurowego",
   "year": 2022,
   "month": 6,
@@ -1891,23 +1891,6 @@
   "authors": [
    "Jolanta Kwiatkowska-Malina",
    "Anna Bielska",
-   "Andrzej Szymon Borkowski"
-  ],
-  "bibtex": null,
-  "source": "ORCID"
- },
- {
-  "title": "Komputerowe modele przestrzenne - zastosowanie w analizach i projektach",
-  "year": 2015,
-  "month": 0,
-  "added": 1625503572266,
-  "type": "conference",
-  "orcid_type": "conference-poster",
-  "venue": "",
-  "doi": "",
-  "url": "",
-  "authors": [
-   "Małgorzata Denis",
    "Andrzej Szymon Borkowski"
   ],
   "bibtex": null,
@@ -2318,6 +2301,22 @@
   "source": "ORCID"
  },
  {
+  "title": "A Literature Review of BIM Definitions: Narrow and Broad Views",
+  "year": 2023,
+  "month": 11,
+  "added": 1699930517395,
+  "type": "preprint",
+  "orcid_type": "preprint",
+  "venue": "",
+  "doi": "10.20944/preprints202311.0764.v1",
+  "url": "https://doi.org/10.20944/preprints202311.0764.v1",
+  "authors": [
+   "Andrzej Szymon Borkowski"
+  ],
+  "bibtex": null,
+  "source": "ORCID"
+ },
+ {
   "title": "Mapy glebowo-rolnicze w skali 1:5000 jako źródło danych oceny zmienności przestrzennej gleb",
   "year": 2017,
   "month": 0,
@@ -2600,6 +2599,23 @@
   "doi": "10.14597/infraeco.2014.2.2.027",
   "url": "http://doi.org/10.14597/infraeco.2014.2.2.027",
   "authors": [],
+  "bibtex": null,
+  "source": "ORCID"
+ },
+ {
+  "title": "Komputerowe modele przestrzenne - zastosowanie w analizach i projektach",
+  "year": 2015,
+  "month": 0,
+  "added": 1625503572266,
+  "type": "conference",
+  "orcid_type": "conference-poster",
+  "venue": "",
+  "doi": "",
+  "url": "",
+  "authors": [
+   "Małgorzata Denis",
+   "Andrzej Szymon Borkowski"
+  ],
   "bibtex": null,
   "source": "ORCID"
  },
