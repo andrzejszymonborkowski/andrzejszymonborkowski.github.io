@@ -206,22 +206,6 @@
   "source": "ORCID"
  },
  {
-  "title": "The ‘Heavy Families’ plug-in for Autodesk Revit, used to detect heavy BIM library objects",
-  "year": 2025,
-  "month": 12,
-  "added": 1765808688574,
-  "type": "data",
-  "orcid_type": "data-set",
-  "venue": "Warsaw University of Technology",
-  "doi": "10.71724/njm2-1f30",
-  "url": "",
-  "authors": [
-   "Andrzej Szymon Borkowski"
-  ],
-  "bibtex": null,
-  "source": "ORCID"
- },
- {
   "title": "Automated Identification of Heavy BIM Library Components: A Multi-Criteria Analysis Tool for Model Optimization",
   "year": 2025,
   "month": 12,
@@ -730,7 +714,7 @@
   "type": "preprint",
   "orcid_type": "preprint",
   "venue": "Zenodo",
-  "doi": "10.5281/zenodo.22924334",
+  "doi": "10.5281/zenodo.22924335",
   "url": "",
   "authors": [
    "Andrzej Borkowski",
@@ -835,6 +819,23 @@
   "url": "https://doi.org/10.5604/01.3001.0056.1870",
   "authors": [
    "Andrzej Szymon Borkowski"
+  ],
+  "bibtex": null,
+  "source": "ORCID"
+ },
+ {
+  "title": "Evacuation simulations of a fire emergency based on a BIM model using agent-based simulations in NetLogo",
+  "year": 2026,
+  "month": 12,
+  "added": 1797329592028,
+  "type": "journal",
+  "orcid_type": "journal-article",
+  "venue": "Archives of Civil Engineering",
+  "doi": "10.24425/ace.2026.6459",
+  "url": "https://doi.org/10.24425/ace.2026.6459",
+  "authors": [
+   "Andrzej Szymon Borkowski",
+   "Paulina Jarema"
   ],
   "bibtex": null,
   "source": "ORCID"
@@ -1033,22 +1034,6 @@
   "venue": "Technologies",
   "doi": "10.3390/technologies11060176",
   "url": "https://doi.org/10.3390/technologies11060176",
-  "authors": [
-   "Andrzej Szymon Borkowski"
-  ],
-  "bibtex": null,
-  "source": "ORCID"
- },
- {
-  "title": "Ekologia narzędzi BIM – georeferencja modeli obiektówbudowlanych z wykorzystaniem CDE",
-  "year": 2023,
-  "month": 12,
-  "added": 1702306081081,
-  "type": "journal",
-  "orcid_type": "journal-article",
-  "venue": "Przegląd Budowlany",
-  "doi": "10.5604/01.3001.0054.1332",
-  "url": "https://doi.org/10.5604/01.3001.0054.1332",
   "authors": [
    "Andrzej Szymon Borkowski"
   ],
@@ -1696,6 +1681,22 @@
   "source": "ORCID"
  },
  {
+  "title": "The ‘Heavy Families’ plug-in for Autodesk Revit, used to detect heavy BIM library objects",
+  "year": 2025,
+  "month": 12,
+  "added": 1765808688574,
+  "type": "data",
+  "orcid_type": "data-set",
+  "venue": "Warsaw University of Technology",
+  "doi": "10.71724/njm2-1f30",
+  "url": "",
+  "authors": [
+   "Andrzej Szymon Borkowski"
+  ],
+  "bibtex": null,
+  "source": "ORCID"
+ },
+ {
   "title": "Zastosowanie technologii BIM w istniejących obiektach na przykładzie budynku biurowego",
   "year": 2022,
   "month": 6,
@@ -2317,6 +2318,22 @@
   "source": "ORCID"
  },
  {
+  "title": "Ekologia narzędzi BIM – georeferencja modeli obiektówbudowlanych z wykorzystaniem CDE",
+  "year": 2023,
+  "month": 12,
+  "added": 1702306081081,
+  "type": "journal",
+  "orcid_type": "journal-article",
+  "venue": "Przegląd Budowlany",
+  "doi": "10.5604/01.3001.0054.1332",
+  "url": "https://doi.org/10.5604/01.3001.0054.1332",
+  "authors": [
+   "Andrzej Szymon Borkowski"
+  ],
+  "bibtex": null,
+  "source": "ORCID"
+ },
+ {
   "title": "Mapy glebowo-rolnicze w skali 1:5000 jako źródło danych oceny zmienności przestrzennej gleb",
   "year": 2017,
   "month": 0,
@@ -2357,22 +2374,6 @@
   "added": 1625503574491,
   "type": "conference",
   "orcid_type": "conference-paper",
-  "venue": "",
-  "doi": "",
-  "url": "",
-  "authors": [
-   "Andrzej Szymon Borkowski"
-  ],
-  "bibtex": null,
-  "source": "ORCID"
- },
- {
-  "title": "GIS na kierunku studiów Gospodarka Przestrzenna",
-  "year": 2015,
-  "month": 0,
-  "added": 1625503576302,
-  "type": "conference",
-  "orcid_type": "conference-poster",
   "venue": "",
   "doi": "",
   "url": "",
@@ -2782,6 +2783,22 @@
   "url": "",
   "authors": [
    "Jolanta Kwiatkowska-Malina",
+   "Andrzej Szymon Borkowski"
+  ],
+  "bibtex": null,
+  "source": "ORCID"
+ },
+ {
+  "title": "GIS na kierunku studiów Gospodarka Przestrzenna",
+  "year": 2015,
+  "month": 0,
+  "added": 1625503576302,
+  "type": "conference",
+  "orcid_type": "conference-poster",
+  "venue": "",
+  "doi": "",
+  "url": "",
+  "authors": [
    "Andrzej Szymon Borkowski"
   ],
   "bibtex": null,
