@@ -206,22 +206,6 @@
   "source": "ORCID"
  },
  {
-  "title": "Automated Identification of Heavy BIM Library Components: A Multi-Criteria Analysis Tool for Model Optimization",
-  "year": 2025,
-  "month": 12,
-  "added": 1766365581662,
-  "type": "preprint",
-  "orcid_type": "preprint",
-  "venue": "",
-  "doi": "10.20944/preprints202512.1703.v1",
-  "url": "https://doi.org/10.20944/preprints202512.1703.v1",
-  "authors": [
-   "Andrzej Szymon Borkowski"
-  ],
-  "bibtex": null,
-  "source": "ORCID"
- },
- {
   "title": "A Conceptual AI-based Framework for Clash Triage in Building Information Modeling (BIM)",
   "year": 2025,
   "month": 12,
@@ -714,7 +698,7 @@
   "type": "preprint",
   "orcid_type": "preprint",
   "venue": "Zenodo",
-  "doi": "10.5281/zenodo.22924334",
+  "doi": "10.5281/zenodo.22924335",
   "url": "",
   "authors": [
    "Andrzej Borkowski",
@@ -836,6 +820,23 @@
   "authors": [
    "Andrzej Szymon Borkowski",
    "Paulina Jarema"
+  ],
+  "bibtex": null,
+  "source": "ORCID"
+ },
+ {
+  "title": "Głos użytkownika a decyzje dostawcy oprogramowania BIM: popularność i wdrażanie pomysłów zgłaszanychna forum Autodesk Revit Ideas",
+  "year": 2026,
+  "month": 12,
+  "added": 1797946009167,
+  "type": "journal",
+  "orcid_type": "journal-article",
+  "venue": "BUILDER",
+  "doi": "10.5604/01.3001.0056.2020",
+  "url": "https://doi.org/10.5604/01.3001.0056.2020",
+  "authors": [
+   "Andrzej Borkowski",
+   "Magdalena Kładź"
   ],
   "bibtex": null,
   "source": "ORCID"
@@ -1018,22 +1019,6 @@
   "venue": "Journal of Sensor and Actuator Networks",
   "doi": "10.3390/jsan13020019",
   "url": "https://doi.org/10.3390/jsan13020019",
-  "authors": [
-   "Andrzej Szymon Borkowski"
-  ],
-  "bibtex": null,
-  "source": "ORCID"
- },
- {
-  "title": "A Literature Review of BIM Definitions: Narrow and Broad Views",
-  "year": 2023,
-  "month": 12,
-  "added": 1702293715231,
-  "type": "journal",
-  "orcid_type": "journal-article",
-  "venue": "Technologies",
-  "doi": "10.3390/technologies11060176",
-  "url": "https://doi.org/10.3390/technologies11060176",
   "authors": [
    "Andrzej Szymon Borkowski"
   ],
@@ -1697,6 +1682,22 @@
   "source": "ORCID"
  },
  {
+  "title": "Automated Identification of Heavy BIM Library Components: A Multi-Criteria Analysis Tool for Model Optimization",
+  "year": 2025,
+  "month": 12,
+  "added": 1766365581662,
+  "type": "preprint",
+  "orcid_type": "preprint",
+  "venue": "",
+  "doi": "10.20944/preprints202512.1703.v1",
+  "url": "https://doi.org/10.20944/preprints202512.1703.v1",
+  "authors": [
+   "Andrzej Szymon Borkowski"
+  ],
+  "bibtex": null,
+  "source": "ORCID"
+ },
+ {
   "title": "Zastosowanie technologii BIM w istniejących obiektach na przykładzie budynku biurowego",
   "year": 2022,
   "month": 6,
@@ -1710,23 +1711,6 @@
    "Andrzej Borkowski"
   ],
   "bibtex": "@article{Borkowski_2022,\tdoi = {10.15199/33.2022.06.11},\turl = {https://doi.org/10.15199%2F33.2022.06.11},\tyear = 2022,\tmonth = {jun},\tpublisher = {Wydawnictwo {SIGMA}-{NOT}, sp. z.o.o.},\tvolume = {1},\tnumber = {6},\tpages = {68--72},\tauthor = {Andrzej Borkowski},\ttitle = {Zastosowanie technologii {BIM} w istniej{\\k{a}}cych obiektach na przyk{\\l}adzie budynku biurowego},\tjournal = {{MATERIA}{\\L}Y {BUDOWLANE}}}",
-  "source": "ORCID"
- },
- {
-  "title": "Budowa modeli przestrzennych 3D ze szczególnym uwzględnieniem analizy oddziaływania przedsięwzięć na środowisko przyrodnicze",
-  "year": 2015,
-  "month": 0,
-  "added": 1625503586107,
-  "type": "conference",
-  "orcid_type": "conference-abstract",
-  "venue": "",
-  "doi": "",
-  "url": "",
-  "authors": [
-   "Jolanta Kwiatkowska-Malina",
-   "Andrzej Szymon Borkowski"
-  ],
-  "bibtex": null,
   "source": "ORCID"
  },
  {
@@ -2318,6 +2302,22 @@
   "source": "ORCID"
  },
  {
+  "title": "A Literature Review of BIM Definitions: Narrow and Broad Views",
+  "year": 2023,
+  "month": 12,
+  "added": 1702293715231,
+  "type": "journal",
+  "orcid_type": "journal-article",
+  "venue": "Technologies",
+  "doi": "10.3390/technologies11060176",
+  "url": "https://doi.org/10.3390/technologies11060176",
+  "authors": [
+   "Andrzej Szymon Borkowski"
+  ],
+  "bibtex": null,
+  "source": "ORCID"
+ },
+ {
   "title": "Ekologia narzędzi BIM – georeferencja modeli obiektówbudowlanych z wykorzystaniem CDE",
   "year": 2023,
   "month": 12,
@@ -2530,6 +2530,23 @@
   "url": "",
   "authors": [
    "Andrzej Borkowski"
+  ],
+  "bibtex": null,
+  "source": "ORCID"
+ },
+ {
+  "title": "Budowa modeli przestrzennych 3D ze szczególnym uwzględnieniem analizy oddziaływania przedsięwzięć na środowisko przyrodnicze",
+  "year": 2015,
+  "month": 0,
+  "added": 1625503586107,
+  "type": "conference",
+  "orcid_type": "conference-abstract",
+  "venue": "",
+  "doi": "",
+  "url": "",
+  "authors": [
+   "Jolanta Kwiatkowska-Malina",
+   "Andrzej Szymon Borkowski"
   ],
   "bibtex": null,
   "source": "ORCID"
