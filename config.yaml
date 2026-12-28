@@ -85,7 +85,7 @@ stats:
   - value: 12
     label: "h-index (Scopus)"
     label_pl: "indeks Hirscha (Scopus)"
-  - value: 187
+  - value: 199
     label: "manuscript reviews"
     label_pl: "recenzji artykułów"
   - value: 81
