@@ -73,6 +73,22 @@
   "source": "ORCID"
  },
  {
+  "title": "Dark lecture: an innovative teaching method based on transparent expert ignorance exploration. A case study in BIM engineering education",
+  "year": 2026,
+  "month": 11,
+  "added": 1789524825252,
+  "type": "journal",
+  "orcid_type": "journal-article",
+  "venue": "European Journal of Engineering Education",
+  "doi": "10.1080/03043797.2026.2730643",
+  "url": "https://doi.org/10.1080/03043797.2026.2730643",
+  "authors": [
+   "Andrzej Szymon Borkowski"
+  ],
+  "bibtex": null,
+  "source": "ORCID"
+ },
+ {
   "title": "BCF as an Example of Reification and Serialization in Building Information Modeling (BIM) Practice",
   "year": 2026,
   "month": 3,
@@ -668,22 +684,6 @@
   "venue": "Warsaw University of Technology",
   "doi": "10.71724/49f6-nh59",
   "url": "",
-  "authors": [
-   "Andrzej Szymon Borkowski"
-  ],
-  "bibtex": null,
-  "source": "ORCID"
- },
- {
-  "title": "Dark lecture: an innovative teaching method based on transparent expert ignorance exploration. A case study in BIM engineering education",
-  "year": 2026,
-  "month": 9,
-  "added": 1789524825252,
-  "type": "journal",
-  "orcid_type": "journal-article",
-  "venue": "European Journal of Engineering Education",
-  "doi": "10.1080/03043797.2026.2730643",
-  "url": "https://doi.org/10.1080/03043797.2026.2730643",
   "authors": [
    "Andrzej Szymon Borkowski"
   ],
